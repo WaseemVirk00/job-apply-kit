@@ -1,0 +1,31 @@
+name: Site changed or broke
+description: A job site's page, URL or flow no longer matches the reference notes
+labels: [site-changed]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Site and country
+      placeholder: "linkedin.com (any), pk.indeed.com, ..."
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Reference page that is out of date
+      placeholder: skills/job-apply/references/sources/linkedin.md
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed?
+      description: Old behaviour versus what you see now. Describe it in words; do not paste screenshots of your account or inbox.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix (optional)
+  - type: input
+    id: date
+    attributes:
+      label: Date you saw it (YYYY-MM-DD)

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/WaseemVirk00/job-apply-kit/security/advisories/new
+    about: Do not open a public issue for security problems or personal-data leaks.

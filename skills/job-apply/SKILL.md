@@ -50,7 +50,7 @@ Never invent a profile fact. If something is missing, ask or leave the field out
 
 1. Read the files from section 0, then **count today's actions** (section 4a) and say how much of each cap is left. If a cap is already used up, stop that activity and report.
 2. Close stale browser tabs (the pane has a tab cap of about 9).
-3. Search only fresh postings (last 24 hours, newest first). See `references/linkedin.md` and `references/indeed-and-email.md` for URLs and quirks.
+3. Search only fresh postings (last 24 hours, newest first). See `references/sources/linkedin.md` and `references/sources/indeed-and-email.md` for URLs and quirks, and the matching file in `references/regions/` (for example `pk.md`) for local CV style, salary and work-authorization norms.
 4. For each posting: compare to `applied-jobs.csv` and `skipped-companies.md` (never apply twice to the same company + role), then check fit against the profile and skip rules.
 5. Apply according to the autonomy level. Use the standard answers. Verify the correct CV is selected on the resume step. Uncheck "follow company" and similar marketing boxes. Confirm the "submitted" screen.
 6. Discard drafts for jobs you skip.
@@ -101,7 +101,7 @@ How to apply them:
 - Messaging 1st-degree connections is unlimited, but keep it relevant: tech recruiters, talent acquisition, and the hiring manager for a role the candidate applied to. Skip the candidate's current employer's HR.
 - Log every contact in `recruiters.md` (who, company, date, status) **and** add one row per action to `outreach-log.csv` (this is what the daily caps count). Follow up once after 5-7 days.
 - Respect the daily caps in section 4a.
-- See `references/linkedin.md` for the browser technique that works for sending messages.
+- See `references/sources/linkedin.md` for the browser technique that works for sending messages.
 
 ## 6. Reply check ("Check my job replies")
 
@@ -122,9 +122,15 @@ Move clearly promotional mail to Trash, never permanently delete. Show categorie
 - Attach the CV when the connector supports it (file reference "sha256:<hex>:<absolute path>"); otherwise include a public resume link.
 - Do not name the current employer in outreach unless the user asks.
 
-## Files in this kit
+## 9. Stats ("Show my job stats")
 
-- `README.md` - human instructions for installing and using the kit.
+Read `applied-jobs.csv`, `skipped-companies.md`, `outreach-log.csv` and `recruiters.md`. Report: total applied and skipped (skips by reason), applications per platform and per region, applications and messages today against the caps, replies received and response rate, open follow-ups (older than 7 days with no reply), and upcoming deadlines from `manual-todo.md`. Keep it to a short table plus two or three observations (for example "most skips are missing-skill: widen or narrow keywords?"). Do not invent numbers; if a file is empty say so.
+
+## Files in this skill
+
 - `templates/` - starter files for the `job-search/` workspace.
-- `references/linkedin.md` - search URLs, messaging technique, gotchas.
-- `references/indeed-and-email.md` - Indeed, company sites, Gmail rules.
+- `references/sources/linkedin.md` - search URLs, messaging technique, gotchas.
+- `references/sources/indeed-and-email.md` - Indeed, company sites, Gmail rules.
+- `references/regions/` - per-region notes (CV style, salary, work authorization). `_template.md` shows how to add one.
+
+Repository-level docs (README, CONTRIBUTING, evals) live outside this folder.

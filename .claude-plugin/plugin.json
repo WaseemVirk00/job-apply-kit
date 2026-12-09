@@ -1,0 +1,9 @@
+{
+  "name": "job-apply-kit",
+  "version": "0.2.0",
+  "description": "Honest, rate-limited job search assistant: CV import, fresh-job search, applications, tracking, recruiter outreach and reply checks.",
+  "license": "MIT",
+  "homepage": "https://github.com/WaseemVirk00/job-apply-kit",
+  "repository": "https://github.com/WaseemVirk00/job-apply-kit",
+  "keywords": ["job-search", "careers", "resume", "recruiting", "automation"]
+}

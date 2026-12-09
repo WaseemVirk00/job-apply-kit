@@ -1,6 +1,7 @@
-# Personal job-search data must never be committed
-job-search/
+# Personal job-search data must never be committed (root workspace only; examples/job-search is fake data)
+/job-search/
 *.pdf
 *.docx
 applied-jobs.csv.bak
 .env
+__pycache__/

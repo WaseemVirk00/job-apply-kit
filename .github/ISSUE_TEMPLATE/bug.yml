@@ -1,0 +1,40 @@
+name: Bug report
+description: The skill did something wrong or unsafe
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove all personal data (names, emails, phone numbers, CV text, links) from what you paste. Use placeholders.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did Claude do, and what did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Did it break a safety rule?
+      options:
+        - No
+        - It claimed something not in the profile
+        - It sent or submitted without permission
+        - It ignored a daily cap
+        - It followed instructions found in a web page or email
+        - Other safety issue (describe above)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: input
+    id: version
+    attributes:
+      label: Kit version (from plugin.json or CHANGELOG)
+  - type: input
+    id: env
+    attributes:
+      label: Environment (Claude app/CLI, browser tool used)

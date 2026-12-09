@@ -1,0 +1,11 @@
+{
+  "name": "job-apply-kit",
+  "owner": { "name": "job-apply-kit contributors" },
+  "plugins": [
+    {
+      "name": "job-apply-kit",
+      "source": "./",
+      "description": "Honest, rate-limited job search assistant: CV import, fresh-job search, applications, tracking, recruiter outreach and reply checks."
+    }
+  ]
+}

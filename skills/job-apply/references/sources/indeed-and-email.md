@@ -1,3 +1,5 @@
+Last verified: 2026-12-09
+
 # Indeed, company sites and email
 
 ## Indeed

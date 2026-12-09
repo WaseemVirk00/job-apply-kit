@@ -1,3 +1,5 @@
+Last verified: 2026-12-09
+
 # LinkedIn reference
 
 These notes come from real runs. LinkedIn changes often; if something stops working, check the page with a screenshot first.
