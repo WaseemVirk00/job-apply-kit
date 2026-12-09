@@ -1,5 +1,7 @@
 # Candidate profile (Claude answers ONLY from this file)
 
+> Tip: on first run Claude can fill most of this from your CV (see SKILL.md 1a). Rows imported from the CV are marked "from CV, unconfirmed" until you confirm them. Years per skill are calculated from job dates, with the arithmetic shown in Notes.
+
 ## Identity
 - Name:
 - City, country:
@@ -39,6 +41,16 @@ Highest education and year:
 - [ ] A. Fill forms, stop before Submit; user presses Submit
 - [ ] B. Submit one-click Easy Apply jobs automatically
 - [ ] C. B plus send emails/messages (still personalised, never bulk blasts)
+
+## Daily caps (the skill stops each action type at its cap; see SKILL.md 4a)
+- Job applications per day: 15
+- Direct messages per day: 20
+- Connection requests per day: 10
+- Emails sent per day: 10
+- Time zone (days roll over at midnight here):
+- Dry-run mode (search and report only, submit nothing): [ ] on  [x] off
+
+`outreach-log.csv` holds one row per message / connection request / email (type = `message`, `connection`, `email`); applications are counted from `applied-jobs.csv`.
 
 ## Extra skip rules (user-specific)
 -

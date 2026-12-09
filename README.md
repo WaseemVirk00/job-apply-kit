@@ -16,7 +16,27 @@ Pick one:
 2. **As a project.** Put this folder in any workspace and tell Claude: "Read job-apply-kit/SKILL.md and set up my job search."
 
 ## First run
-Say: **"Set up my job search."** Claude interviews you (target roles, regions, real skills and the ones you lack, salary, notice period, CV name, how much it may do on its own) and creates `job-search/` from the templates.
+Say: **"Set up my job search"** and give Claude the path to your newest CV (PDF or Word).
+
+1. **CV import:** Claude reads the CV and drafts your profile: contact city, employers, education, languages, and years per skill calculated from your job dates (it shows the arithmetic). It does not store date of birth, ID numbers, photo, marital status or street address.
+2. You correct the draft in one pass.
+3. Claude then asks only what a CV can't tell it: skills you do NOT have, target roles and regions, salary, notice period, sponsorship, how much it may do on its own, and your daily caps.
+
+No CV file? Claude falls back to a short interview.
+
+## Daily caps
+To protect your accounts and keep applications targeted, Claude stops each action type at a daily cap. Defaults:
+
+| Action | Per day |
+|---|---|
+| Applications | 15 |
+| Messages to recruiters | 20 |
+| Connection requests | 10 |
+| Emails sent | 10 |
+
+- Counts come from `applied-jobs.csv` and `outreach-log.csv`, so keep them up to date (Claude does it automatically).
+- When a cap is reached, leftover good matches go into the "Next round queue" in `manual-todo.md` for tomorrow.
+- Say "allow 25 today" to raise a cap for one day (hard ceilings: 50 applications, 40 messages). Say "dry run" to search and report without submitting or sending anything.
 
 ## Every day
 Say one of these:
@@ -34,7 +54,8 @@ Say one of these:
 | `applied-jobs.csv` | Every application: date, platform, company, role, location, notes |
 | `skipped-companies.md` | Rejected postings and why (never reopened) |
 | `manual-todo.md` | Things only you can do (CV uploads, interviews, sign-ins) |
-| `recruiters.md` | Outreach log and follow-up dates |
+| `recruiters.md` | Outreach notes, replies and follow-up dates |
+| `outreach-log.csv` | One row per message, connection request or email (feeds the daily caps) |
 | `outreach-messages.md` | Your message templates |
 
 ## Safety and honesty

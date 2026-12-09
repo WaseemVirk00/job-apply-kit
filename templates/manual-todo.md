@@ -16,5 +16,8 @@ Tick when done.
 ## Emails drafted, waiting for your go-ahead
 - [ ] 
 
+## Next round queue (good matches left over because a daily cap was reached)
+- 
+
 ## Not yet opened (may fit)
 - 
