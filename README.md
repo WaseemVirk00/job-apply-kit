@@ -32,7 +32,7 @@ No CV file? It falls back to a short interview.
 | Say | Or run | What happens |
 |---|---|---|
 | "Run today's job round" (add "short" or "dry run") | `/job-round` | Searches fresh postings, applies per your autonomy level, updates trackers, reports |
-| "Message recruiters for <role>" | `/job-outreach` | Drafts or sends personalised outreach within caps |
+| "Message recruiters for my target role" | `/job-outreach` | Drafts or sends personalised outreach within caps |
 | "Check my job replies" | `/job-replies` | Reads email/LinkedIn for answers, interviews, deadlines, bounces |
 | "Show my job stats" | `/job-stats` | Totals, caps used today, response rate, follow-ups due |
 

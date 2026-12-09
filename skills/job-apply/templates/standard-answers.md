@@ -16,7 +16,7 @@ Fill once. Claude reuses these and lists any guess it had to make.
 - Dependents:
 - Open to relocation:
 - Needs visa sponsorship:
-- "Authorized to work without sponsorship" in <country> (answer truthfully per country):
+- "Authorized to work without sponsorship" in {country} (answer truthfully per country):
 - Willing to commute / work on-site / hybrid / remote (per city):
 
 ## Other recurring questions

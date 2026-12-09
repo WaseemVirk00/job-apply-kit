@@ -119,7 +119,7 @@ Move clearly promotional mail to Trash, never permanently delete. Show categorie
 - Plain text, short, specific to the role, one clear ask.
 - Mention the exact job title and where it was advertised.
 - Mail clients auto-link text such as "ASP.NET" or "Node.js"; write "ASP .NET" or "Node js" in emails if you see the link problem.
-- Attach the CV when the connector supports it (file reference "sha256:<hex>:<absolute path>"); otherwise include a public resume link.
+- Attach the CV when the connector supports it (file reference `sha256:<hex>:<absolute path>`); otherwise include a public resume link.
 - Do not name the current employer in outreach unless the user asks.
 
 ## 9. Stats ("Show my job stats")

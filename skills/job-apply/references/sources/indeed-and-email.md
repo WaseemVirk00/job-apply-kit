@@ -15,7 +15,7 @@ Last verified: 2026-12-09
 
 ## Email applications (Gmail connector)
 - Draft by default; send only if the autonomy level allows it or the user says go.
-- One email per recipient, plain text, role-specific subject: "Application: <Role> - <Name>".
+- One email per recipient, plain text, role-specific subject: "Application: {Role} - {Name}".
 - Attach the CV when the connector supports it: set the attachment to a file reference `sha256:<64 lowercase hex SHA-256>:<absolute path with / separators>` and a filename. Otherwise include a public resume link. Small files only if the connector requires base64.
 - Mail clients auto-link names such as "ASP.NET" or "Node.js". Write "ASP .NET" or "Node js" in emails if this happens.
 - Do not name the current employer unless asked.
