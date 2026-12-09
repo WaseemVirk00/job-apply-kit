@@ -1,7 +1,7 @@
 Last verified: YYYY-MM-DD
 Status: starter | reviewed
 
-# Region pack: <Country or region>
+# Region pack: {Country or region}
 
 ## Hiring portals people actually use
 -

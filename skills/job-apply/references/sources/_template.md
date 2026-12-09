@@ -1,7 +1,7 @@
 Last verified: YYYY-MM-DD
-Applies to: <site> in <countries>
+Applies to: {site} in {countries}
 
-# Source: <site name>
+# Source: {site name}
 
 ## Terms note
 What the site's terms say about automation, and the safe way to use it (the user's own signed-in session, human pace, no bulk scraping, no bot-detection bypass).
