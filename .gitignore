@@ -1,0 +1,6 @@
+# Personal job-search data must never be committed
+job-search/
+*.pdf
+*.docx
+applied-jobs.csv.bak
+.env
