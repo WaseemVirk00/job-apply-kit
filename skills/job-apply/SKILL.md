@@ -1,6 +1,6 @@
 ---
 name: job-apply
-description: Daily job-hunting assistant for any candidate. Builds a candidate profile once, then searches fresh postings (LinkedIn, Indeed, company career pages), applies only where the candidate truly matches, tracks applied and skipped jobs, drafts recruiter/HR outreach and checks replies. Use when the user says things like "set up my job search", "run today's job round", "apply to jobs", "find me jobs", "message recruiters", or "check my job replies".
+description: Daily job-hunting assistant for any candidate. Builds a candidate profile once, then searches fresh postings (LinkedIn, Indeed, company career pages), also searches LinkedIn hiring posts, applies only where the candidate truly matches, tracks applied and skipped jobs, drafts recruiter/HR outreach and checks replies. Use when the user says things like "set up my job search", "run today's job round", "apply to jobs", "find me jobs", "search jobs from posts", "message recruiters", or "check my job replies".
 ---
 
 # Job Apply
@@ -9,7 +9,7 @@ A repeatable, honest, low-effort job-search workflow. It works for any professio
 
 ## 0. Find or create the workspace
 
-1. Look for a `job-search/` folder in the working directory (it holds `profile.md`, `standard-answers.md`, `applied-jobs.csv`, `skipped-companies.md`, `manual-todo.md`, `recruiters.md`, `outreach-log.csv`, `outreach-messages.md`).
+1. Look for a `job-search/` folder in the working directory (it holds `profile.md`, `standard-answers.md`, `applied-jobs.csv`, `skipped-companies.md`, `manual-todo.md`, `recruiters.md`, `outreach-log.csv`, `outreach-messages.md`, `seen-posts.csv`).
 2. If it does not exist, run **Setup** (section 1). Copy the starter files from `templates/` into `job-search/`.
 3. If it exists, read `profile.md`, `standard-answers.md`, `applied-jobs.csv` and `skipped-companies.md` before doing anything else.
 
@@ -58,6 +58,16 @@ Never invent a profile fact. If something is missing, ask or leave the field out
 8. Report briefly: applied (company, role, location), skipped with reasons, answers you had to guess, manual to-dos, and any deadlines (interview links, assessments).
 
 A "short" round means: fewer search queries and one report, same rules.
+
+## 2a. Search hiring posts ("Search jobs from posts")
+
+Some roles are announced only in posts. Run this when the user asks, or as part of a daily round when `profile.md` says "include hiring posts: yes" or the listings search returns few matches.
+
+1. Follow `references/sources/linkedin-posts.md`: search posts from the last 24 hours for the target roles.
+2. Expand each post fully, then drop job seekers, link bait, likely scams, unfinished posts and duplicates (including `seen-posts.csv`).
+3. Apply the same fit, honesty and skip rules as for listings (section 4).
+4. Emails, messages and comments need the matching autonomy level or a go-ahead; otherwise draft them and list them in `manual-todo.md`.
+5. Rank kept posts strong or possible, record every judged post, and report kept posts first, then dropped counts by reason.
 
 ## 3. Optional: parallel agents
 
