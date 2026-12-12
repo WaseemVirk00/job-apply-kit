@@ -33,6 +33,7 @@ No CV file? It falls back to a short interview.
 |---|---|---|
 | "Run today's job round" (add "short" or "dry run") | `/job-round` | Searches fresh postings, applies per your autonomy level, updates trackers, reports |
 | "Message recruiters for my target role" | `/job-outreach` | Drafts or sends personalised outreach within caps |
+| "Search jobs from posts" | `/job-posts` | Finds roles announced only in LinkedIn posts and filters out scams |
 | "Check my job replies" | `/job-replies` | Reads email/LinkedIn for answers, interviews, deadlines, bounces |
 | "Show my job stats" | `/job-stats` | Totals, caps used today, response rate, follow-ups due |
 
@@ -45,6 +46,7 @@ Claude stops each action type at a daily cap. Defaults: **15 applications, 20 re
 | `profile.md` | Your facts, real skills, NO-list, CV name, autonomy level, caps |
 | `standard-answers.md` | Salary, notice, relocation, sponsorship answers |
 | `applied-jobs.csv` | Every application: date, platform, company, role, location, notes |
+| `seen-posts.csv` | Hiring posts already judged, so they are not read twice |
 | `outreach-log.csv` | One row per message, connection request or email |
 | `skipped-companies.md` | Rejected postings and why (never reopened) |
 | `manual-todo.md` | Things only you can do, plus the next-round queue |

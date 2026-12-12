@@ -2,6 +2,12 @@
 
 All notable changes are listed here. Format based on Keep a Changelog; versions follow semantic versioning.
 
+## [0.3.0] - 2026-12-12
+### Added
+- Hiring-post search: finds roles announced only in LinkedIn posts, filters job seekers, link bait and scams, and drafts emails or messages for approval (`/job-posts`, `references/sources/linkedin-posts.md`).
+- Query patterns, strong/possible ranking, email-domain check and a `seen-posts.csv` log so posts are not judged twice.
+- Eval scenario for scam and noise posts.
+
 ## [0.2.0] - 2026-12-09
 ### Added
 - CV import during setup (years per skill computed from dates; sensitive fields never stored).
